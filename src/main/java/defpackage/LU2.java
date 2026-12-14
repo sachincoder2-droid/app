@@ -1,0 +1,34 @@
+package defpackage;
+
+/* JADX INFO: loaded from: classes.dex */
+public final class LU2 {
+    public final String a;
+    public final String b;
+
+    public LU2(String str, String str2) {
+        this.a = str;
+        this.b = str2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof LU2)) {
+            return false;
+        }
+        LU2 lu2 = (LU2) obj;
+        return AbstractC2894ag3.b(this.a, lu2.a) && AbstractC2894ag3.b(this.b, lu2.b);
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode() + (this.a.hashCode() * 31);
+    }
+
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Compiled(summary=");
+        sb.append(this.a);
+        sb.append(", body=");
+        return NK.h(sb, this.b, ")");
+    }
+}

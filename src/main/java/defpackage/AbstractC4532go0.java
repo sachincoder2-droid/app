@@ -1,0 +1,100 @@
+package defpackage;
+
+import java.util.List;
+
+/* JADX INFO: renamed from: go0, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public abstract class AbstractC4532go0 {
+    public static final C4264fo0 a;
+    public static final C4264fo0 b;
+    public static final C4264fo0 c;
+    public static final C4264fo0 d;
+    public static final C4264fo0 e;
+    public static final C4264fo0 f;
+    public static final C4264fo0 g;
+    public static final C4264fo0 h;
+    public static final C4264fo0 i;
+    public static final C4264fo0 j;
+    public static final C4264fo0 k;
+    public static final C4264fo0 l;
+    public static final C4264fo0 m;
+    public static final C4264fo0 n;
+    public static final C4264fo0 o;
+    public static final C4264fo0 p;
+    public static final C4264fo0 q;
+    public static final C4264fo0 r;
+    public static final C4264fo0 s;
+    public static final C4264fo0 t;
+    public static final C4264fo0 u;
+    public static final C4264fo0 v;
+    public static final C4264fo0 w;
+
+    static {
+        long j2 = C0247Cj0.n;
+        long j3 = C0247Cj0.p;
+        long j4 = C0247Cj0.o;
+        a = new C4264fo0(j2, j3, j4, AbstractC0039Aj0.J, RW1.b(AbstractC0039Aj0.I), AbstractC0143Bj0.g, null);
+        long j5 = C0247Cj0.w;
+        long j6 = C0247Cj0.m;
+        b = new C4264fo0(j5, j6, C0247Cj0.x, AbstractC0039Aj0.z, RW1.b(AbstractC0039Aj0.y), AbstractC0143Bj0.u, null);
+        long j7 = C0247Cj0.u;
+        long j8 = C0247Cj0.v;
+        float f2 = AbstractC0039Aj0.R;
+        float f3 = AbstractC0039Aj0.Q;
+        QW1 qw1B = RW1.b(f3);
+        ZA2 za2 = AbstractC0143Bj0.P;
+        c = new C4264fo0(j7, j6, j8, f2, qw1B, za2, null);
+        long j9 = C0247Cj0.q;
+        long j10 = C0247Cj0.s;
+        long j11 = C0247Cj0.r;
+        d = new C4264fo0(j9, j10, j11, f2, RW1.b(f3), za2, null);
+        float f4 = AbstractC0039Aj0.F;
+        float f5 = AbstractC0039Aj0.E;
+        QW1 qw1B2 = RW1.b(f5);
+        ZA2 za3 = AbstractC0143Bj0.G;
+        C4264fo0 c4264fo0 = new C4264fo0(j9, j10, j11, f4, qw1B2, za3, null);
+        e = c4264fo0;
+        long j12 = C0247Cj0.c;
+        long j13 = C0247Cj0.i;
+        long j14 = C0247Cj0.B;
+        QW1 qw1B3 = RW1.b(f5);
+        float f6 = 1;
+        long j15 = C0247Cj0.h;
+        C4264fo0 c4264fo1 = new C4264fo0(j12, j13, j14, f4, qw1B3, za3, AbstractC2889af3.a(f6, j15));
+        f = c4264fo1;
+        g = new C4264fo0(j12, j13, j14, AbstractC0039Aj0.k, RW1.b(AbstractC0039Aj0.j), AbstractC0143Bj0.Q, AbstractC2889af3.a(f6, j15));
+        float f7 = AbstractC0039Aj0.l0;
+        QW1 qw1B4 = RW1.b(f5);
+        ZA2 za4 = AbstractC0143Bj0.H;
+        h = new C4264fo0(j7, j6, j8, f7, qw1B4, za4, null);
+        long j16 = C0247Cj0.z;
+        float f8 = AbstractC0039Aj0.p0;
+        QW1 qw1B5 = RW1.b(AbstractC0039Aj0.n0);
+        ZA2 za5 = AbstractC0143Bj0.o;
+        float f9 = AbstractC0039Aj0.o0;
+        long j17 = C0247Cj0.y;
+        i = new C4264fo0(j12, j16, j14, f8, qw1B5, za5, AbstractC2889af3.a(f9, j17));
+        List list = C0247Cj0.H;
+        j = new C4264fo0(j2, j3, j4, AbstractC0039Aj0.O0, RW1.b(AbstractC0039Aj0.N0), AbstractC0143Bj0.y, null);
+        k = new C4264fo0(j12, j13, j14, AbstractC0039Aj0.U0, RW1.b(AbstractC0039Aj0.T0), za2, AbstractC2889af3.a(f6, j15));
+        l = new C4264fo0(j9, j10, j11, f7, RW1.b(f5), za4, null);
+        m = new C4264fo0(j12, j13, j14, f7, RW1.b(f5), za4, AbstractC2889af3.a(f6, j15));
+        n = new C4264fo0(j2, j3, j4, AbstractC0039Aj0.Z0, RW1.a, za2, null);
+        ZA2 za6 = AbstractC0143Bj0.Z;
+        o = C4264fo0.a(c4264fo0, 0L, 0L, 0L, za6, 95);
+        p = C4264fo0.a(c4264fo1, 0L, 0L, 0L, za6, 95);
+        float f10 = AbstractC0039Aj0.k1;
+        float f11 = AbstractC0039Aj0.j1;
+        QW1 qw1B6 = RW1.b(f11);
+        ZA2 za7 = AbstractC0143Bj0.Y;
+        q = new C4264fo0(j12, j13, j14, f10, qw1B6, za7, AbstractC2889af3.a(f6, j15));
+        r = new C4264fo0(j9, j10, j11, f10, RW1.b(f11), za7, null);
+        s = new C4264fo0(j12, j16, j14, f10, RW1.b(f11), za7, AbstractC2889af3.a(f9, j17));
+        float f12 = AbstractC0039Aj0.q1;
+        float f13 = AbstractC0039Aj0.p1;
+        t = new C4264fo0(j12, j13, j14, f12, RW1.b(f13), za2, AbstractC2889af3.a(f6, j15));
+        u = new C4264fo0(j2, j3, j4, f12, RW1.b(f13), za2, null);
+        v = new C4264fo0(j7, j6, j8, f12, RW1.b(f13), za2, null);
+        w = new C4264fo0(j12, j16, j14, f12, RW1.b(f13), za2, AbstractC2889af3.a(f9, j17));
+    }
+}

@@ -1,0 +1,162 @@
+package defpackage;
+
+import java.util.LinkedHashMap;
+
+/* JADX INFO: renamed from: iH, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C4926iH {
+    public static final Rg3 b;
+    public static final C8751wa c;
+    public static final LinkedHashMap d;
+    public static final C4926iH e;
+    public static final C4926iH f;
+    public static final C4926iH g;
+    public static final C4926iH h;
+    public static final C4926iH i;
+    public static final C4926iH j;
+    public static final C4926iH k;
+    public static final C4926iH l;
+    public static final C4926iH m;
+    public static final C4926iH n;
+    public static final C4926iH o;
+    public static final C4926iH p;
+    public static final C4926iH q;
+    public static final C4926iH r;
+    public static final C4926iH s;
+    public static final C4926iH t;
+    public final String a;
+
+    static {
+        Rg3 rg3 = new Rg3(22);
+        b = rg3;
+        c = new C8751wa(22);
+        d = new LinkedHashMap();
+        Rg3.c(rg3, "SSL_RSA_WITH_NULL_MD5");
+        Rg3.c(rg3, "SSL_RSA_WITH_NULL_SHA");
+        Rg3.c(rg3, "SSL_RSA_EXPORT_WITH_RC4_40_MD5");
+        Rg3.c(rg3, "SSL_RSA_WITH_RC4_128_MD5");
+        Rg3.c(rg3, "SSL_RSA_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "SSL_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        Rg3.c(rg3, "SSL_RSA_WITH_DES_CBC_SHA");
+        e = Rg3.c(rg3, "SSL_RSA_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA");
+        Rg3.c(rg3, "SSL_DHE_DSS_WITH_DES_CBC_SHA");
+        Rg3.c(rg3, "SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        Rg3.c(rg3, "SSL_DHE_RSA_WITH_DES_CBC_SHA");
+        Rg3.c(rg3, "SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "SSL_DH_anon_EXPORT_WITH_RC4_40_MD5");
+        Rg3.c(rg3, "SSL_DH_anon_WITH_RC4_128_MD5");
+        Rg3.c(rg3, "SSL_DH_anon_EXPORT_WITH_DES40_CBC_SHA");
+        Rg3.c(rg3, "SSL_DH_anon_WITH_DES_CBC_SHA");
+        Rg3.c(rg3, "SSL_DH_anon_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_KRB5_WITH_DES_CBC_SHA");
+        Rg3.c(rg3, "TLS_KRB5_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_KRB5_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_KRB5_WITH_DES_CBC_MD5");
+        Rg3.c(rg3, "TLS_KRB5_WITH_3DES_EDE_CBC_MD5");
+        Rg3.c(rg3, "TLS_KRB5_WITH_RC4_128_MD5");
+        Rg3.c(rg3, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_SHA");
+        Rg3.c(rg3, "TLS_KRB5_EXPORT_WITH_RC4_40_SHA");
+        Rg3.c(rg3, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_MD5");
+        Rg3.c(rg3, "TLS_KRB5_EXPORT_WITH_RC4_40_MD5");
+        f = Rg3.c(rg3, "TLS_RSA_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_DH_anon_WITH_AES_128_CBC_SHA");
+        g = Rg3.c(rg3, "TLS_RSA_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_DH_anon_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_RSA_WITH_NULL_SHA256");
+        Rg3.c(rg3, "TLS_RSA_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_RSA_WITH_AES_256_CBC_SHA256");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA256");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA256");
+        Rg3.c(rg3, "TLS_DH_anon_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_DH_anon_WITH_AES_256_CBC_SHA256");
+        Rg3.c(rg3, "TLS_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_PSK_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_PSK_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_PSK_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_PSK_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_RSA_WITH_SEED_CBC_SHA");
+        h = Rg3.c(rg3, "TLS_RSA_WITH_AES_128_GCM_SHA256");
+        i = Rg3.c(rg3, "TLS_RSA_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_AES_128_GCM_SHA256");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_AES_128_GCM_SHA256");
+        Rg3.c(rg3, "TLS_DHE_DSS_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_DH_anon_WITH_AES_128_GCM_SHA256");
+        Rg3.c(rg3, "TLS_DH_anon_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_EMPTY_RENEGOTIATION_INFO_SCSV");
+        Rg3.c(rg3, "TLS_FALLBACK_SCSV");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_NULL_SHA");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_NULL_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_NULL_SHA");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_NULL_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        j = Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA");
+        k = Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_anon_WITH_NULL_SHA");
+        Rg3.c(rg3, "TLS_ECDH_anon_WITH_RC4_128_SHA");
+        Rg3.c(rg3, "TLS_ECDH_anon_WITH_3DES_EDE_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_anon_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDH_anon_WITH_AES_256_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384");
+        Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384");
+        l = Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256");
+        m = Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256");
+        Rg3.c(rg3, "TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384");
+        n = Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256");
+        o = Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256");
+        Rg3.c(rg3, "TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384");
+        Rg3.c(rg3, "TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA");
+        Rg3.c(rg3, "TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA");
+        p = Rg3.c(rg3, "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        q = Rg3.c(rg3, "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256");
+        Rg3.c(rg3, "TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        Rg3.c(rg3, "TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256");
+        r = Rg3.c(rg3, "TLS_AES_128_GCM_SHA256");
+        s = Rg3.c(rg3, "TLS_AES_256_GCM_SHA384");
+        t = Rg3.c(rg3, "TLS_CHACHA20_POLY1305_SHA256");
+        Rg3.c(rg3, "TLS_AES_128_CCM_SHA256");
+        Rg3.c(rg3, "TLS_AES_128_CCM_8_SHA256");
+    }
+
+    public C4926iH(String str) {
+        this.a = str;
+    }
+
+    public final String toString() {
+        return this.a;
+    }
+}

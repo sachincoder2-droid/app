@@ -1,0 +1,46 @@
+package androidx.compose.ui.draw;
+
+import defpackage.AbstractC2894ag3;
+import defpackage.AbstractC2902ai1;
+import defpackage.AbstractC4776hi1;
+import defpackage.C2161Uu;
+import defpackage.C2369Wu;
+import defpackage.InterfaceC0139Bi0;
+import kotlin.Metadata;
+
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0082\b\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/ui/draw/DrawWithCacheElement;", "Lhi1;", "LUu;", "ui_release"}, k = 1, mv = {1, 8, 0})
+final /* data */ class DrawWithCacheElement extends AbstractC4776hi1 {
+    public final InterfaceC0139Bi0 b;
+
+    public DrawWithCacheElement(InterfaceC0139Bi0 interfaceC0139Bi0) {
+        this.b = interfaceC0139Bi0;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof DrawWithCacheElement) && AbstractC2894ag3.b(this.b, ((DrawWithCacheElement) obj).b);
+    }
+
+    public final int hashCode() {
+        return this.b.hashCode();
+    }
+
+    @Override // defpackage.AbstractC4776hi1
+    public final AbstractC2902ai1 m() {
+        return new C2161Uu(new C2369Wu(), this.b);
+    }
+
+    @Override // defpackage.AbstractC4776hi1
+    public final void n(AbstractC2902ai1 abstractC2902ai1) {
+        C2161Uu c2161Uu = (C2161Uu) abstractC2902ai1;
+        c2161Uu.d0 = this.b;
+        c2161Uu.Q0();
+    }
+
+    public final String toString() {
+        return "DrawWithCacheElement(onBuildDrawCache=" + this.b + ')';
+    }
+}

@@ -1,0 +1,25 @@
+package defpackage;
+
+/* JADX INFO: renamed from: kS0, reason: case insensitive filesystem */
+/* JADX INFO: loaded from: classes.dex */
+public final class C5505kS0 extends AbstractC4710hU {
+    public int R;
+    public Object S;
+    public Object T;
+    public /* synthetic */ Object U;
+    public final /* synthetic */ C7916tS0 V;
+    public int W;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C5505kS0(C7916tS0 c7916tS0, InterfaceC4174fU interfaceC4174fU) {
+        super(interfaceC4174fU);
+        this.V = c7916tS0;
+    }
+
+    @Override // defpackage.AbstractC5337jp
+    public final Object u(Object obj) {
+        this.U = obj;
+        this.W |= Integer.MIN_VALUE;
+        return this.V.g(0, null, this);
+    }
+}
